@@ -13,7 +13,7 @@
 
 ## Toolkit
 
-- **Languages:** TypeScript, JavaScript, Java, Python, PHP, C, Dart
+- **Languages:**  Java, TypeScript, JavaScript, Python, PHP, C, Dart
 - **Frontend:** React, Angular, HTML5, CSS3, Tailwind CSS, Bootstrap
 - **Backend:** Node.js, Express, Spring
 - **Data & cloud:** MongoDB, MySQL, PostgreSQL, AWS
